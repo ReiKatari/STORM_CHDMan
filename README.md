@@ -66,9 +66,9 @@
 
 <div>
 
-**Grafische Oberflaeche fuer verlustfreie Stapelkomprimierung, Konvertierung und Pruefung optischer Disc-Images im CHD-Format.**
+**Grafische Oberfläche für verlustfreie Stapelkomprimierung, Konvertierung und Prüfung optischer Disc-Images im CHD-Format.**
 
-- Parallele Stapelverarbeitung zum Komprimieren, Konvertieren und Pruefen hunderter Disc-Images.
+- Parallele Stapelverarbeitung zum Komprimieren, Konvertieren und Prüfen hunderter Disc-Images.
 - Automatische Plattformerkennung anhand von Sektorstrukturen, Headern und Seriennummern-Datenbanken.
 - Direktes Entpacken von ZIP-, RAR- und 7Z-Archiven im laufenden Betrieb inklusive Bereinigung.
 - Intelligente Zielordner-Sortierung fertiger CHD-Dateien nach den jeweiligen Zielsystemen.
